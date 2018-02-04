@@ -1,4 +1,4 @@
-[Home](https://github.com/xXAndrew28Xx/MoreStorage/wiki)
+## [Home](https://github.com/xXAndrew28Xx/MoreStorage/wiki)
 ## Configs
 - [Main Config](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Main-Config)
 - [Chests Config](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Chests-Config)
