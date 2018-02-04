@@ -6,3 +6,7 @@ Keeping 1.13 support in mind, this plugin uses the namespaced format. Every item
 
 You can find the id of an item by hovering over it in your inventory.
 ![Creative Inventory open while hovering over an item.](https://i.imgur.com/dVFs0WD.png)
+
+# Custom Chest Ids
+
+Custom chests may be referenced via `chest:ID` (`chest` namespace, which is not optional unlike `minecraft`) where `ID` is the id of the chest as defined in `chests.yml`.
