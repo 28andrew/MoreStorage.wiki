@@ -7,3 +7,6 @@
 - [Item Format](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Item-Format)
 - [Item ID Format](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Item-ID-Format)
 - [Recipe Format](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Recipe-Format)
+
+## Other
+- [Developer API](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Developer-API)
