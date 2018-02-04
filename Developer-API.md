@@ -3,7 +3,7 @@
 If you want to use MoreStorage's API, you must first get an instance of MoreStorage. Before you even do that though, you'll want to check if MoreStorage is running. Either `soft-depend` or `depend` on MoreStorage in your plugin.yml, if you `soft-depend` you'll need to check if the retrieved MoreStorage instance is null. You can retrieve an instance of MoreStorage through the PluginManager.
 
 ## Example Code
-```
+```java
 package my.plugin;
 
 import org.bukkit.plugin.java.JavaPlugin;
