@@ -12,6 +12,7 @@ import me.andrew28.morestorage.MoreStorage;
 
 public class MyPlugin extends JavaPlugin {
     private MoreStorage moreStorage;
+
     @Override
     public void onEnable() {
         Plugin moreStoragePlugin = getServer().getPluginManager().getPlugin("MoreStorage");
