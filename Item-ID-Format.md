@@ -1,4 +1,4 @@
-# Minecraft Item Type Format
+# Item ID Format
 
 Keeping 1.13 support in mind, this plugin uses the namespaced format. Every item in Minecraft has a unique id to it, which starts with `minecraft:` (minecraft is the namespace). When entering these names into configurations, the `minecraft:` part is optional.
 
