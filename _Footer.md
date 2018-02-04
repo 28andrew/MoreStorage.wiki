@@ -1,1 +1,1 @@
-© 2018 xXAndrew28Xx - Plugin version `0.1.0`
+© 2018 xXAndrew28Xx - Up to date with plugin version `0.1.0`
