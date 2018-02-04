@@ -22,7 +22,7 @@ In `chests`, you may specify the custom chests that you want. The name of the co
 
 | Node | Required | Default Value | Explanation |
 | ---- | -------- | ------------- | ----------- |
-| `name` | **true** |  | The display name of your chest |
+| `name` | **true** |  | The display name of your chest (color codes with `&` or `§` are allowed) |
 | `permission` | false |  | The permission required to craft and place down this chest |
 | `id` or `type` | false | `minecraft:chest` | The item & block type of the chest. See [here](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Minecraft-Item-Type-Format) for info about the item type format. |
 | `lore` | false |  | The lore of the chest item |
