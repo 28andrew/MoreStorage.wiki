@@ -1,0 +1,8 @@
+[Home](https://github.com/xXAndrew28Xx/MoreStorage/wiki)
+## Configs
+- [Main Config](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Main-Config)
+- [Chests Config](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Chests-Config)
+## Formats
+- [Item Format](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Item-Format)
+- [Item ID Format](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Item-ID-Format)
+- [Recipe Format](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Recipe-Format)
