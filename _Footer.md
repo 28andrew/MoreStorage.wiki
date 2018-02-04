@@ -1,0 +1,1 @@
+© 2018 xXAndrew28Xx - Plugin version `0.1.0`
