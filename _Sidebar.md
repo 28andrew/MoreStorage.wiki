@@ -1,8 +1,7 @@
 ## [Home](https://github.com/xXAndrew28Xx/MoreStorage/wiki)
 ## Configs
 - [Main Config](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Main-Config)
-- Chests
-    - [Chests Config](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Chests-Config)
+- [Chests Config](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Chests-Config)
     - [Default Chests](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Default-Chests)
 ## Formats
 - [Item Format](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Item-Format)
