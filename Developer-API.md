@@ -26,3 +26,6 @@ public class MyPlugin extends JavaPlugin {
     }
 }
 ```
+
+## Javadocs
+Javadocs can be found at [this link](https://xxandrew28xx.github.io/MoreStorage/javadoc/).
