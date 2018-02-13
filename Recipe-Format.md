@@ -30,6 +30,6 @@ recipe:
   items:
     coal:
       type: minecraft:coal
-      amount 3:
+      amount: 3
     feather: minecraft:feather
 ```
