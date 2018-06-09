@@ -24,7 +24,7 @@ In `chests`, you may specify the custom chests that you want. The name of the co
 | ---- | -------- | ------------- | ----------- |
 | `name` | **true** |  | The display name of your chest (color codes with `&` or `§` are allowed) |
 | `permission` | false |  | The permission required to craft and place down this chest |
-| `id` or `type` | false | `minecraft:chest` | The item & block type of the chest. See [here](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Minecraft-Item-Type-Format) for info about the item type format. |
+| `id` or `type` | false | `minecraft:chest` | The item & block type of the chest. See [here](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Item-ID-Format) for info about the item type format. |
 | `lore` | false |  | The lore of the chest item |
 | `slots` or `rows` | **true** |  | The amount of slots (if not a multiple of 9, the user will be prevented from using the slots at the end of the row) or rows in the size of this chest |
 | `recipe` | false |  | A recipe that can be used to craft this chest, use `recipes` for multiple recipes. See [this page](https://github.com/xXAndrew28Xx/MoreStorage/wiki/Recipe-Format) for recipe format. |
