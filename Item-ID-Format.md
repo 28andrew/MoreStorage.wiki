@@ -9,4 +9,4 @@ You can find the id of an item by hovering over it in your inventory.
 
 ## Custom Chest Ids
 
-Custom chests may be referenced via `chest:ID` (`chest` namespace, which is not optional unlike `minecraft`) where `ID` refers to a chest at chests.yml node `chest.ID`.
+Custom chests may be referenced via `chest:ID` (`chest` namespace, which is not optional unlike `minecraft`) where `ID` refers to a chest at chests.yml node `chests.ID`.
